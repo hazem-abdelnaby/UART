@@ -1,0 +1,47 @@
+Loading db file '/home/ICer/Assigments/Ass_Syn_2.0/std_cells/scmetro_tsmc_cl013g_rvt_ss_1p08v_125c.db'
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -hier
+        -analysis_effort low
+Design : Top_TX
+Version: O-2018.06-SP1
+Date   : Sat Aug  8 02:52:58 2026
+****************************************
+
+
+Library(s) Used:
+
+    scmetro_tsmc_cl013g_rvt_ss_1p08v_125c (File: /home/ICer/Assigments/Ass_Syn_2.0/std_cells/scmetro_tsmc_cl013g_rvt_ss_1p08v_125c.db)
+
+
+Operating Conditions: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c   Library: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+Top_TX                 tsmc13_wl50       scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+
+
+Global Operating Voltage = 1.08 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+--------------------------------------------------------------------------------
+                                       Switch   Int      Leak     Total
+Hierarchy                              Power    Power    Power    Power    %
+--------------------------------------------------------------------------------
+Top_TX                                 8.01e-05 6.51e-05 8.56e+05 1.00e-03 100.0
+  U4 (Parity_Calc_TX)                  1.37e-05 2.36e-05 2.77e+05 3.14e-04  31.4
+  U3 (MUX_TX)                          9.18e-06 6.68e-07 2.46e+04 3.44e-05   3.4
+  U2 (serializer_TX)                   4.35e-05 3.28e-05 4.20e+05 4.96e-04  49.6
+  U1 (FSM_TX)                          1.37e-05 8.00e-06 1.34e+05 1.56e-04  15.6
+1

@@ -1,0 +1,47 @@
+ 
+****************************************
+Report : area
+Design : Top_TX
+Version: O-2018.06-SP1
+Date   : Sat Aug  8 02:52:57 2026
+****************************************
+
+Library(s) Used:
+
+    scmetro_tsmc_cl013g_rvt_ss_1p08v_125c (File: /home/ICer/Assigments/Ass_Syn_2.0/std_cells/scmetro_tsmc_cl013g_rvt_ss_1p08v_125c.db)
+
+Number of ports:                           55
+Number of nets:                           153
+Number of cells:                          104
+Number of combinational cells:             73
+Number of sequential cells:                27
+Number of macros/black boxes:               0
+Number of buf/inv:                         12
+Number of references:                       4
+
+Combinational area:                673.072408
+Buf/Inv area:                       69.425300
+Noncombinational area:             678.955894
+Macro/Black Box area:                0.000000
+Net Interconnect area:           65800.326050
+
+Total cell area:                  1352.028302
+Total area:                      67152.354352
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  --------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-    Noncombi-  Black-
+                                  Total      Total    national  national   boxes   Design
+--------------------------------  ---------  -------  --------  ---------  ------  --------------
+Top_TX                            1352.0283    100.0    0.0000     0.0000  0.0000  Top_TX
+U1                                 185.9186     13.8  107.0797    78.8389  0.0000  FSM_TX
+U2                                 701.3132     51.9  334.1828   367.1304  0.0000  serializer_TX
+U3                                  30.5942      2.3   30.5942     0.0000  0.0000  MUX_TX
+U4                                 434.2023     32.1  201.2157   232.9866  0.0000  Parity_Calc_TX
+--------------------------------  ---------  -------  --------  ---------  ------  --------------
+Total                                                 673.0724   678.9559  0.0000
+
+1
