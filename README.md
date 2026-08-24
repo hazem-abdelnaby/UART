@@ -1,2 +1,5 @@
-# UART
-A synthesizable Verilog HDL implementation of a UART Transmitter and Receiver featuring FSM-based control, configurable parity support, self-checking verification, and comprehensive simulation-based validation.
+UART
+
+A fully synthesizable and modular UART (Universal Asynchronous Receiver/Transmitter) implementation in Verilog HDL, featuring both Transmitter (TX) and Receiver (RX) paths with FSM-based control logic, configurable parity generation and checking, oversampling-based data reception, start/stop bit validation, and robust error detection mechanisms. The design follows a hierarchical RTL architecture with clearly separated functional blocks to enhance readability, maintainability, and reusability.
+
+The project includes comprehensive self-checking testbenches, directed verification scenarios, and simulation-based validation covering normal operation, parity-enabled communication, and error-handling cases. RTL quality has been verified through lint analysis, achieving a clean sign-off with no critical violations, and the design has successfully passed synthesis, demonstrating hardware realizability and implementation readiness for FPGA/ASIC design flows. This project highlights industry-standard digital design practices, including FSM design, RTL coding, verification methodology, linting, and synthesis-driven development.
