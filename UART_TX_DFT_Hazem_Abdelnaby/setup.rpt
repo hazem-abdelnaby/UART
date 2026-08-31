@@ -1,0 +1,2456 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 100
+Design : Top_TX
+Version: O-2018.06-SP1
+Date   : Tue Sep  1 00:53:02 2026
+****************************************
+
+Operating Conditions: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c   Library: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+Wire Load Model Mode: top
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U1/cur_state_reg[2]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  SE (in)                                  0.35     300.35 r
+  U1/test_se (FSM_TX_test_1)               0.00     300.35 r
+  U1/cur_state_reg[2]/SE (SDFFRQX2M)       0.00     300.35 r
+  data arrival time                                 300.35
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U1/cur_state_reg[2]/CK (SDFFRQX2M)       0.00     999.97 r
+  library setup time                      -0.59     999.39
+  data required time                                999.39
+  -----------------------------------------------------------
+  data required time                                999.39
+  data arrival time                                -300.35
+  -----------------------------------------------------------
+  slack (MET)                                       699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U1/cur_state_reg[1]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  SE (in)                                  0.35     300.35 r
+  U1/test_se (FSM_TX_test_1)               0.00     300.35 r
+  U1/cur_state_reg[1]/SE (SDFFRQX2M)       0.00     300.35 r
+  data arrival time                                 300.35
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U1/cur_state_reg[1]/CK (SDFFRQX2M)       0.00     999.97 r
+  library setup time                      -0.59     999.39
+  data required time                                999.39
+  -----------------------------------------------------------
+  data required time                                999.39
+  data arrival time                                -300.35
+  -----------------------------------------------------------
+  slack (MET)                                       699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U1/cur_state_reg[0]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  SE (in)                                  0.35     300.35 r
+  U1/test_se (FSM_TX_test_1)               0.00     300.35 r
+  U1/cur_state_reg[0]/SE (SDFFRQX2M)       0.00     300.35 r
+  data arrival time                                 300.35
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U1/cur_state_reg[0]/CK (SDFFRQX2M)       0.00     999.97 r
+  library setup time                      -0.59     999.39
+  data required time                                999.39
+  -----------------------------------------------------------
+  data required time                                999.39
+  data arrival time                                -300.35
+  -----------------------------------------------------------
+  slack (MET)                                       699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U2/P_DATA_Hold_reg[6]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 r
+  SE (in)                                                 0.35     300.35 r
+  U2/test_se (serializer_TX_test_1)                       0.00     300.35 r
+  U2/P_DATA_Hold_reg[6]/SE (SDFFRQX2M)                    0.00     300.35 r
+  data arrival time                                                300.35
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U2/P_DATA_Hold_reg[6]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.59     999.39
+  data required time                                               999.39
+  --------------------------------------------------------------------------
+  data required time                                               999.39
+  data arrival time                                               -300.35
+  --------------------------------------------------------------------------
+  slack (MET)                                                      699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U2/P_DATA_Hold_reg[5]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 r
+  SE (in)                                                 0.35     300.35 r
+  U2/test_se (serializer_TX_test_1)                       0.00     300.35 r
+  U2/P_DATA_Hold_reg[5]/SE (SDFFRQX2M)                    0.00     300.35 r
+  data arrival time                                                300.35
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U2/P_DATA_Hold_reg[5]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.59     999.39
+  data required time                                               999.39
+  --------------------------------------------------------------------------
+  data required time                                               999.39
+  data arrival time                                               -300.35
+  --------------------------------------------------------------------------
+  slack (MET)                                                      699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U2/P_DATA_Hold_reg[4]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 r
+  SE (in)                                                 0.35     300.35 r
+  U2/test_se (serializer_TX_test_1)                       0.00     300.35 r
+  U2/P_DATA_Hold_reg[4]/SE (SDFFRQX2M)                    0.00     300.35 r
+  data arrival time                                                300.35
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U2/P_DATA_Hold_reg[4]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.59     999.39
+  data required time                                               999.39
+  --------------------------------------------------------------------------
+  data required time                                               999.39
+  data arrival time                                               -300.35
+  --------------------------------------------------------------------------
+  slack (MET)                                                      699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U2/P_DATA_Hold_reg[3]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 r
+  SE (in)                                                 0.35     300.35 r
+  U2/test_se (serializer_TX_test_1)                       0.00     300.35 r
+  U2/P_DATA_Hold_reg[3]/SE (SDFFRQX2M)                    0.00     300.35 r
+  data arrival time                                                300.35
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U2/P_DATA_Hold_reg[3]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.59     999.39
+  data required time                                               999.39
+  --------------------------------------------------------------------------
+  data required time                                               999.39
+  data arrival time                                               -300.35
+  --------------------------------------------------------------------------
+  slack (MET)                                                      699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U2/P_DATA_Hold_reg[2]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 r
+  SE (in)                                                 0.35     300.35 r
+  U2/test_se (serializer_TX_test_1)                       0.00     300.35 r
+  U2/P_DATA_Hold_reg[2]/SE (SDFFRQX2M)                    0.00     300.35 r
+  data arrival time                                                300.35
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U2/P_DATA_Hold_reg[2]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.59     999.39
+  data required time                                               999.39
+  --------------------------------------------------------------------------
+  data required time                                               999.39
+  data arrival time                                               -300.35
+  --------------------------------------------------------------------------
+  slack (MET)                                                      699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U2/P_DATA_Hold_reg[1]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 r
+  SE (in)                                                 0.35     300.35 r
+  U2/test_se (serializer_TX_test_1)                       0.00     300.35 r
+  U2/P_DATA_Hold_reg[1]/SE (SDFFRQX2M)                    0.00     300.35 r
+  data arrival time                                                300.35
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U2/P_DATA_Hold_reg[1]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.59     999.39
+  data required time                                               999.39
+  --------------------------------------------------------------------------
+  data required time                                               999.39
+  data arrival time                                               -300.35
+  --------------------------------------------------------------------------
+  slack (MET)                                                      699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U2/P_DATA_Hold_reg[0]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 r
+  SE (in)                                                 0.35     300.35 r
+  U2/test_se (serializer_TX_test_1)                       0.00     300.35 r
+  U2/P_DATA_Hold_reg[0]/SE (SDFFRQX2M)                    0.00     300.35 r
+  data arrival time                                                300.35
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U2/P_DATA_Hold_reg[0]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.59     999.39
+  data required time                                               999.39
+  --------------------------------------------------------------------------
+  data required time                                               999.39
+  data arrival time                                               -300.35
+  --------------------------------------------------------------------------
+  slack (MET)                                                      699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U2/ser_data_reg
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  SE (in)                                  0.35     300.35 r
+  U2/test_se (serializer_TX_test_1)        0.00     300.35 r
+  U2/ser_data_reg/SE (SDFFRQX2M)           0.00     300.35 r
+  data arrival time                                 300.35
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/ser_data_reg/CK (SDFFRQX2M)           0.00     999.97 r
+  library setup time                      -0.59     999.39
+  data required time                                999.39
+  -----------------------------------------------------------
+  data required time                                999.39
+  data arrival time                                -300.35
+  -----------------------------------------------------------
+  slack (MET)                                       699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U2/Counter_Done_reg
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  SE (in)                                  0.35     300.35 r
+  U2/test_se (serializer_TX_test_1)        0.00     300.35 r
+  U2/Counter_Done_reg/SE (SDFFRQX2M)       0.00     300.35 r
+  data arrival time                                 300.35
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/Counter_Done_reg/CK (SDFFRQX2M)       0.00     999.97 r
+  library setup time                      -0.59     999.39
+  data required time                                999.39
+  -----------------------------------------------------------
+  data required time                                999.39
+  data arrival time                                -300.35
+  -----------------------------------------------------------
+  slack (MET)                                       699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U2/ser_done_reg
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  SE (in)                                  0.35     300.35 r
+  U2/test_se (serializer_TX_test_1)        0.00     300.35 r
+  U2/ser_done_reg/SE (SDFFRQX2M)           0.00     300.35 r
+  data arrival time                                 300.35
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/ser_done_reg/CK (SDFFRQX2M)           0.00     999.97 r
+  library setup time                      -0.59     999.39
+  data required time                                999.39
+  -----------------------------------------------------------
+  data required time                                999.39
+  data arrival time                                -300.35
+  -----------------------------------------------------------
+  slack (MET)                                       699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U2/Counter_reg[2]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  SE (in)                                  0.35     300.35 r
+  U2/test_se (serializer_TX_test_1)        0.00     300.35 r
+  U2/Counter_reg[2]/SE (SDFFRQX2M)         0.00     300.35 r
+  data arrival time                                 300.35
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/Counter_reg[2]/CK (SDFFRQX2M)         0.00     999.97 r
+  library setup time                      -0.59     999.39
+  data required time                                999.39
+  -----------------------------------------------------------
+  data required time                                999.39
+  data arrival time                                -300.35
+  -----------------------------------------------------------
+  slack (MET)                                       699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U2/Counter_reg[1]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  SE (in)                                  0.35     300.35 r
+  U2/test_se (serializer_TX_test_1)        0.00     300.35 r
+  U2/Counter_reg[1]/SE (SDFFRQX2M)         0.00     300.35 r
+  data arrival time                                 300.35
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/Counter_reg[1]/CK (SDFFRQX2M)         0.00     999.97 r
+  library setup time                      -0.59     999.39
+  data required time                                999.39
+  -----------------------------------------------------------
+  data required time                                999.39
+  data arrival time                                -300.35
+  -----------------------------------------------------------
+  slack (MET)                                       699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U2/Counter_reg[0]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  SE (in)                                  0.35     300.35 r
+  U2/test_se (serializer_TX_test_1)        0.00     300.35 r
+  U2/Counter_reg[0]/SE (SDFFRQX2M)         0.00     300.35 r
+  data arrival time                                 300.35
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/Counter_reg[0]/CK (SDFFRQX2M)         0.00     999.97 r
+  library setup time                      -0.59     999.39
+  data required time                                999.39
+  -----------------------------------------------------------
+  data required time                                999.39
+  data arrival time                                -300.35
+  -----------------------------------------------------------
+  slack (MET)                                       699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U2/Counter_reg[3]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  SE (in)                                  0.35     300.35 r
+  U2/test_se (serializer_TX_test_1)        0.00     300.35 r
+  U2/Counter_reg[3]/SE (SDFFRQX2M)         0.00     300.35 r
+  data arrival time                                 300.35
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/Counter_reg[3]/CK (SDFFRQX2M)         0.00     999.97 r
+  library setup time                      -0.59     999.39
+  data required time                                999.39
+  -----------------------------------------------------------
+  data required time                                999.39
+  data arrival time                                -300.35
+  -----------------------------------------------------------
+  slack (MET)                                       699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U4/par_bit_reg
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 r
+  SE (in)                                  0.35     300.35 r
+  U4/test_se (Parity_Calc_TX_test_1)       0.00     300.35 r
+  U4/par_bit_reg/SE (SDFFRQX2M)            0.00     300.35 r
+  data arrival time                                 300.35
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U4/par_bit_reg/CK (SDFFRQX2M)            0.00     999.97 r
+  library setup time                      -0.59     999.39
+  data required time                                999.39
+  -----------------------------------------------------------
+  data required time                                999.39
+  data arrival time                                -300.35
+  -----------------------------------------------------------
+  slack (MET)                                       699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[5]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 r
+  SE (in)                                                 0.35     300.35 r
+  U4/test_se (Parity_Calc_TX_test_1)                      0.00     300.35 r
+  U4/P_DATA_Hold_reg[5]/SE (SDFFRQX2M)                    0.00     300.35 r
+  data arrival time                                                300.35
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[5]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.59     999.39
+  data required time                                               999.39
+  --------------------------------------------------------------------------
+  data required time                                               999.39
+  data arrival time                                               -300.35
+  --------------------------------------------------------------------------
+  slack (MET)                                                      699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[1]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 r
+  SE (in)                                                 0.35     300.35 r
+  U4/test_se (Parity_Calc_TX_test_1)                      0.00     300.35 r
+  U4/P_DATA_Hold_reg[1]/SE (SDFFRQX2M)                    0.00     300.35 r
+  data arrival time                                                300.35
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[1]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.59     999.39
+  data required time                                               999.39
+  --------------------------------------------------------------------------
+  data required time                                               999.39
+  data arrival time                                               -300.35
+  --------------------------------------------------------------------------
+  slack (MET)                                                      699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[4]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 r
+  SE (in)                                                 0.35     300.35 r
+  U4/test_se (Parity_Calc_TX_test_1)                      0.00     300.35 r
+  U4/P_DATA_Hold_reg[4]/SE (SDFFRQX2M)                    0.00     300.35 r
+  data arrival time                                                300.35
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[4]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.59     999.39
+  data required time                                               999.39
+  --------------------------------------------------------------------------
+  data required time                                               999.39
+  data arrival time                                               -300.35
+  --------------------------------------------------------------------------
+  slack (MET)                                                      699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[0]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 r
+  SE (in)                                                 0.35     300.35 r
+  U4/test_se (Parity_Calc_TX_test_1)                      0.00     300.35 r
+  U4/P_DATA_Hold_reg[0]/SE (SDFFRQX2M)                    0.00     300.35 r
+  data arrival time                                                300.35
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[0]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.59     999.39
+  data required time                                               999.39
+  --------------------------------------------------------------------------
+  data required time                                               999.39
+  data arrival time                                               -300.35
+  --------------------------------------------------------------------------
+  slack (MET)                                                      699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[6]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 r
+  SE (in)                                                 0.35     300.35 r
+  U4/test_se (Parity_Calc_TX_test_1)                      0.00     300.35 r
+  U4/P_DATA_Hold_reg[6]/SE (SDFFRQX2M)                    0.00     300.35 r
+  data arrival time                                                300.35
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[6]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.59     999.39
+  data required time                                               999.39
+  --------------------------------------------------------------------------
+  data required time                                               999.39
+  data arrival time                                               -300.35
+  --------------------------------------------------------------------------
+  slack (MET)                                                      699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[2]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 r
+  SE (in)                                                 0.35     300.35 r
+  U4/test_se (Parity_Calc_TX_test_1)                      0.00     300.35 r
+  U4/P_DATA_Hold_reg[2]/SE (SDFFRQX2M)                    0.00     300.35 r
+  data arrival time                                                300.35
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[2]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.59     999.39
+  data required time                                               999.39
+  --------------------------------------------------------------------------
+  data required time                                               999.39
+  data arrival time                                               -300.35
+  --------------------------------------------------------------------------
+  slack (MET)                                                      699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[7]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 r
+  SE (in)                                                 0.35     300.35 r
+  U4/test_se (Parity_Calc_TX_test_1)                      0.00     300.35 r
+  U4/P_DATA_Hold_reg[7]/SE (SDFFRQX2M)                    0.00     300.35 r
+  data arrival time                                                300.35
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[7]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.59     999.39
+  data required time                                               999.39
+  --------------------------------------------------------------------------
+  data required time                                               999.39
+  data arrival time                                               -300.35
+  --------------------------------------------------------------------------
+  slack (MET)                                                      699.04
+
+
+  Startpoint: SE (input port clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[3]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  300.00     300.00 r
+  SE (in)                                                 0.35     300.35 r
+  U4/test_se (Parity_Calc_TX_test_1)                      0.00     300.35 r
+  U4/P_DATA_Hold_reg[3]/SE (SDFFRQX2M)                    0.00     300.35 r
+  data arrival time                                                300.35
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[3]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.59     999.39
+  data required time                                               999.39
+  --------------------------------------------------------------------------
+  data required time                                               999.39
+  data arrival time                                               -300.35
+  --------------------------------------------------------------------------
+  slack (MET)                                                      699.04
+
+
+  Startpoint: SI (input port clocked by scan_clk)
+  Endpoint: U1/cur_state_reg[0]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: INREG
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                   300.00     300.00 f
+  SI (in)                                  0.00     300.00 f
+  U1/test_si (FSM_TX_test_1)               0.00     300.00 f
+  U1/cur_state_reg[0]/SI (SDFFRQX2M)       0.00     300.00 f
+  data arrival time                                 300.00
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U1/cur_state_reg[0]/CK (SDFFRQX2M)       0.00     999.97 r
+  library setup time                      -0.49     999.48
+  data required time                                999.48
+  -----------------------------------------------------------
+  data required time                                999.48
+  data arrival time                                -300.00
+  -----------------------------------------------------------
+  slack (MET)                                       699.48
+
+
+  Startpoint: U4/par_bit_reg
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: SO (output port clocked by scan_clk)
+  Path Group: REGOUT
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U4/par_bit_reg/CK (SDFFRQX2M)            0.00       0.00 r
+  U4/par_bit_reg/Q (SDFFRQX2M)             0.90       0.90 r
+  U4/par_bit (Parity_Calc_TX_test_1)       0.00       0.90 r
+  SO (out)                                 0.00       0.90 r
+  data arrival time                                   0.90
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  output external delay                 -300.00     699.97
+  data required time                                699.97
+  -----------------------------------------------------------
+  data required time                                699.97
+  data arrival time                                  -0.90
+  -----------------------------------------------------------
+  slack (MET)                                       699.07
+
+
+  Startpoint: U1/cur_state_reg[2]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/P_DATA_Hold_reg[5]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U1/cur_state_reg[2]/CK (SDFFRQX2M)       0.00       0.00 r
+  U1/cur_state_reg[2]/Q (SDFFRQX2M)        0.47       0.47 f
+  U1/U15/Y (INVX2M)                        0.13       0.60 r
+  U1/U12/Y (NAND3X2M)                      0.15       0.75 f
+  U1/U8/Y (NAND2X2M)                       0.14       0.89 r
+  U1/ser_en (FSM_TX_test_1)                0.00       0.89 r
+  U2/ser_en (serializer_TX_test_1)         0.00       0.89 r
+  U2/U19/Y (INVX2M)                        0.10       0.99 f
+  U2/U11/Y (AO21XLM)                       0.46       1.45 f
+  U2/U22/Y (NOR2X2M)                       0.33       1.78 r
+  U2/U51/Y (AOI22X1M)                      0.17       1.95 f
+  U2/U50/Y (OAI2BB1X2M)                    0.09       2.04 r
+  U2/P_DATA_Hold_reg[5]/D (SDFFRQX2M)      0.00       2.04 r
+  data arrival time                                   2.04
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/P_DATA_Hold_reg[5]/CK (SDFFRQX2M)     0.00     999.97 r
+  library setup time                      -0.26     999.71
+  data required time                                999.71
+  -----------------------------------------------------------
+  data required time                                999.71
+  data arrival time                                  -2.04
+  -----------------------------------------------------------
+  slack (MET)                                       997.67
+
+
+  Startpoint: U1/cur_state_reg[2]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/P_DATA_Hold_reg[4]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U1/cur_state_reg[2]/CK (SDFFRQX2M)       0.00       0.00 r
+  U1/cur_state_reg[2]/Q (SDFFRQX2M)        0.47       0.47 f
+  U1/U15/Y (INVX2M)                        0.13       0.60 r
+  U1/U12/Y (NAND3X2M)                      0.15       0.75 f
+  U1/U8/Y (NAND2X2M)                       0.14       0.89 r
+  U1/ser_en (FSM_TX_test_1)                0.00       0.89 r
+  U2/ser_en (serializer_TX_test_1)         0.00       0.89 r
+  U2/U19/Y (INVX2M)                        0.10       0.99 f
+  U2/U11/Y (AO21XLM)                       0.46       1.45 f
+  U2/U22/Y (NOR2X2M)                       0.33       1.78 r
+  U2/U49/Y (AOI22X1M)                      0.17       1.95 f
+  U2/U48/Y (OAI2BB1X2M)                    0.09       2.04 r
+  U2/P_DATA_Hold_reg[4]/D (SDFFRQX2M)      0.00       2.04 r
+  data arrival time                                   2.04
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/P_DATA_Hold_reg[4]/CK (SDFFRQX2M)     0.00     999.97 r
+  library setup time                      -0.26     999.71
+  data required time                                999.71
+  -----------------------------------------------------------
+  data required time                                999.71
+  data arrival time                                  -2.04
+  -----------------------------------------------------------
+  slack (MET)                                       997.67
+
+
+  Startpoint: U1/cur_state_reg[2]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/P_DATA_Hold_reg[3]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U1/cur_state_reg[2]/CK (SDFFRQX2M)       0.00       0.00 r
+  U1/cur_state_reg[2]/Q (SDFFRQX2M)        0.47       0.47 f
+  U1/U15/Y (INVX2M)                        0.13       0.60 r
+  U1/U12/Y (NAND3X2M)                      0.15       0.75 f
+  U1/U8/Y (NAND2X2M)                       0.14       0.89 r
+  U1/ser_en (FSM_TX_test_1)                0.00       0.89 r
+  U2/ser_en (serializer_TX_test_1)         0.00       0.89 r
+  U2/U19/Y (INVX2M)                        0.10       0.99 f
+  U2/U11/Y (AO21XLM)                       0.46       1.45 f
+  U2/U22/Y (NOR2X2M)                       0.33       1.78 r
+  U2/U47/Y (AOI22X1M)                      0.17       1.95 f
+  U2/U46/Y (OAI2BB1X2M)                    0.09       2.04 r
+  U2/P_DATA_Hold_reg[3]/D (SDFFRQX2M)      0.00       2.04 r
+  data arrival time                                   2.04
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/P_DATA_Hold_reg[3]/CK (SDFFRQX2M)     0.00     999.97 r
+  library setup time                      -0.26     999.71
+  data required time                                999.71
+  -----------------------------------------------------------
+  data required time                                999.71
+  data arrival time                                  -2.04
+  -----------------------------------------------------------
+  slack (MET)                                       997.67
+
+
+  Startpoint: U1/cur_state_reg[2]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/P_DATA_Hold_reg[2]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U1/cur_state_reg[2]/CK (SDFFRQX2M)       0.00       0.00 r
+  U1/cur_state_reg[2]/Q (SDFFRQX2M)        0.47       0.47 f
+  U1/U15/Y (INVX2M)                        0.13       0.60 r
+  U1/U12/Y (NAND3X2M)                      0.15       0.75 f
+  U1/U8/Y (NAND2X2M)                       0.14       0.89 r
+  U1/ser_en (FSM_TX_test_1)                0.00       0.89 r
+  U2/ser_en (serializer_TX_test_1)         0.00       0.89 r
+  U2/U19/Y (INVX2M)                        0.10       0.99 f
+  U2/U11/Y (AO21XLM)                       0.46       1.45 f
+  U2/U22/Y (NOR2X2M)                       0.33       1.78 r
+  U2/U45/Y (AOI22X1M)                      0.17       1.95 f
+  U2/U44/Y (OAI2BB1X2M)                    0.09       2.04 r
+  U2/P_DATA_Hold_reg[2]/D (SDFFRQX2M)      0.00       2.04 r
+  data arrival time                                   2.04
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/P_DATA_Hold_reg[2]/CK (SDFFRQX2M)     0.00     999.97 r
+  library setup time                      -0.26     999.71
+  data required time                                999.71
+  -----------------------------------------------------------
+  data required time                                999.71
+  data arrival time                                  -2.04
+  -----------------------------------------------------------
+  slack (MET)                                       997.67
+
+
+  Startpoint: U1/cur_state_reg[2]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/P_DATA_Hold_reg[1]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U1/cur_state_reg[2]/CK (SDFFRQX2M)       0.00       0.00 r
+  U1/cur_state_reg[2]/Q (SDFFRQX2M)        0.47       0.47 f
+  U1/U15/Y (INVX2M)                        0.13       0.60 r
+  U1/U12/Y (NAND3X2M)                      0.15       0.75 f
+  U1/U8/Y (NAND2X2M)                       0.14       0.89 r
+  U1/ser_en (FSM_TX_test_1)                0.00       0.89 r
+  U2/ser_en (serializer_TX_test_1)         0.00       0.89 r
+  U2/U19/Y (INVX2M)                        0.10       0.99 f
+  U2/U11/Y (AO21XLM)                       0.46       1.45 f
+  U2/U22/Y (NOR2X2M)                       0.33       1.78 r
+  U2/U43/Y (AOI22X1M)                      0.17       1.95 f
+  U2/U42/Y (OAI2BB1X2M)                    0.09       2.04 r
+  U2/P_DATA_Hold_reg[1]/D (SDFFRQX2M)      0.00       2.04 r
+  data arrival time                                   2.04
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/P_DATA_Hold_reg[1]/CK (SDFFRQX2M)     0.00     999.97 r
+  library setup time                      -0.26     999.71
+  data required time                                999.71
+  -----------------------------------------------------------
+  data required time                                999.71
+  data arrival time                                  -2.04
+  -----------------------------------------------------------
+  slack (MET)                                       997.67
+
+
+  Startpoint: U1/cur_state_reg[2]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/P_DATA_Hold_reg[0]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U1/cur_state_reg[2]/CK (SDFFRQX2M)       0.00       0.00 r
+  U1/cur_state_reg[2]/Q (SDFFRQX2M)        0.47       0.47 f
+  U1/U15/Y (INVX2M)                        0.13       0.60 r
+  U1/U12/Y (NAND3X2M)                      0.15       0.75 f
+  U1/U8/Y (NAND2X2M)                       0.14       0.89 r
+  U1/ser_en (FSM_TX_test_1)                0.00       0.89 r
+  U2/ser_en (serializer_TX_test_1)         0.00       0.89 r
+  U2/U19/Y (INVX2M)                        0.10       0.99 f
+  U2/U11/Y (AO21XLM)                       0.46       1.45 f
+  U2/U22/Y (NOR2X2M)                       0.33       1.78 r
+  U2/U41/Y (AOI22X1M)                      0.17       1.95 f
+  U2/U40/Y (OAI2BB1X2M)                    0.09       2.04 r
+  U2/P_DATA_Hold_reg[0]/D (SDFFRQX2M)      0.00       2.04 r
+  data arrival time                                   2.04
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/P_DATA_Hold_reg[0]/CK (SDFFRQX2M)     0.00     999.97 r
+  library setup time                      -0.26     999.71
+  data required time                                999.71
+  -----------------------------------------------------------
+  data required time                                999.71
+  data arrival time                                  -2.04
+  -----------------------------------------------------------
+  slack (MET)                                       997.67
+
+
+  Startpoint: U1/cur_state_reg[2]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/ser_data_reg
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U1/cur_state_reg[2]/CK (SDFFRQX2M)       0.00       0.00 r
+  U1/cur_state_reg[2]/Q (SDFFRQX2M)        0.47       0.47 f
+  U1/U15/Y (INVX2M)                        0.13       0.60 r
+  U1/U12/Y (NAND3X2M)                      0.15       0.75 f
+  U1/U8/Y (NAND2X2M)                       0.14       0.89 r
+  U1/ser_en (FSM_TX_test_1)                0.00       0.89 r
+  U2/ser_en (serializer_TX_test_1)         0.00       0.89 r
+  U2/U19/Y (INVX2M)                        0.10       0.99 f
+  U2/U11/Y (AO21XLM)                       0.46       1.45 f
+  U2/U22/Y (NOR2X2M)                       0.33       1.78 r
+  U2/U39/Y (AOI22X1M)                      0.17       1.95 f
+  U2/U38/Y (OAI2BB1X2M)                    0.09       2.04 r
+  U2/ser_data_reg/D (SDFFRQX2M)            0.00       2.04 r
+  data arrival time                                   2.04
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/ser_data_reg/CK (SDFFRQX2M)           0.00     999.97 r
+  library setup time                      -0.26     999.71
+  data required time                                999.71
+  -----------------------------------------------------------
+  data required time                                999.71
+  data arrival time                                  -2.04
+  -----------------------------------------------------------
+  slack (MET)                                       997.67
+
+
+  Startpoint: U1/cur_state_reg[2]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/P_DATA_Hold_reg[6]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U1/cur_state_reg[2]/CK (SDFFRQX2M)       0.00       0.00 r
+  U1/cur_state_reg[2]/Q (SDFFRQX2M)        0.47       0.47 f
+  U1/U15/Y (INVX2M)                        0.13       0.60 r
+  U1/U12/Y (NAND3X2M)                      0.15       0.75 f
+  U1/U8/Y (NAND2X2M)                       0.14       0.89 r
+  U1/ser_en (FSM_TX_test_1)                0.00       0.89 r
+  U2/ser_en (serializer_TX_test_1)         0.00       0.89 r
+  U2/U19/Y (INVX2M)                        0.10       0.99 f
+  U2/U11/Y (AO21XLM)                       0.46       1.45 f
+  U2/U22/Y (NOR2X2M)                       0.33       1.78 r
+  U2/U53/Y (NAND2X2M)                      0.10       1.88 f
+  U2/U52/Y (OAI2BB1X2M)                    0.07       1.95 r
+  U2/P_DATA_Hold_reg[6]/D (SDFFRQX2M)      0.00       1.95 r
+  data arrival time                                   1.95
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/P_DATA_Hold_reg[6]/CK (SDFFRQX2M)     0.00     999.97 r
+  library setup time                      -0.26     999.71
+  data required time                                999.71
+  -----------------------------------------------------------
+  data required time                                999.71
+  data arrival time                                  -1.95
+  -----------------------------------------------------------
+  slack (MET)                                       997.77
+
+
+  Startpoint: U4/P_DATA_Hold_reg[1]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U4/par_bit_reg
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U4/P_DATA_Hold_reg[1]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U4/P_DATA_Hold_reg[1]/Q (SDFFRQX2M)                     0.45       0.45 f
+  U4/U5/Y (XOR3XLM)                                       0.50       0.95 f
+  U4/U3/Y (XOR3XLM)                                       0.48       1.43 f
+  U4/par_bit_reg/D (SDFFRQX2M)                            0.00       1.43 f
+  data arrival time                                                  1.43
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/par_bit_reg/CK (SDFFRQX2M)                           0.00     999.97 r
+  library setup time                                     -0.40     999.57
+  data required time                                               999.57
+  --------------------------------------------------------------------------
+  data required time                                               999.57
+  data arrival time                                                 -1.43
+  --------------------------------------------------------------------------
+  slack (MET)                                                      998.14
+
+
+  Startpoint: U1/cur_state_reg[2]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/Counter_Done_reg
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U1/cur_state_reg[2]/CK (SDFFRQX2M)       0.00       0.00 r
+  U1/cur_state_reg[2]/Q (SDFFRQX2M)        0.47       0.47 f
+  U1/U15/Y (INVX2M)                        0.13       0.60 r
+  U1/U12/Y (NAND3X2M)                      0.15       0.75 f
+  U1/U8/Y (NAND2X2M)                       0.14       0.89 r
+  U1/ser_en (FSM_TX_test_1)                0.00       0.89 r
+  U2/ser_en (serializer_TX_test_1)         0.00       0.89 r
+  U2/U19/Y (INVX2M)                        0.10       0.99 f
+  U2/U24/Y (NOR2X2M)                       0.16       1.15 r
+  U2/U30/Y (OAI2BB2X1M)                    0.10       1.24 f
+  U2/Counter_Done_reg/D (SDFFRQX2M)        0.00       1.24 f
+  data arrival time                                   1.24
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/Counter_Done_reg/CK (SDFFRQX2M)       0.00     999.97 r
+  library setup time                      -0.40     999.58
+  data required time                                999.58
+  -----------------------------------------------------------
+  data required time                                999.58
+  data arrival time                                  -1.24
+  -----------------------------------------------------------
+  slack (MET)                                       998.33
+
+
+  Startpoint: U1/cur_state_reg[2]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/ser_done_reg
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U1/cur_state_reg[2]/CK (SDFFRQX2M)       0.00       0.00 r
+  U1/cur_state_reg[2]/Q (SDFFRQX2M)        0.47       0.47 f
+  U1/U15/Y (INVX2M)                        0.13       0.60 r
+  U1/U12/Y (NAND3X2M)                      0.15       0.75 f
+  U1/U8/Y (NAND2X2M)                       0.14       0.89 r
+  U1/ser_en (FSM_TX_test_1)                0.00       0.89 r
+  U2/ser_en (serializer_TX_test_1)         0.00       0.89 r
+  U2/U19/Y (INVX2M)                        0.10       0.99 f
+  U2/U24/Y (NOR2X2M)                       0.16       1.15 r
+  U2/U31/Y (OAI2BB2X1M)                    0.10       1.24 f
+  U2/ser_done_reg/D (SDFFRQX2M)            0.00       1.24 f
+  data arrival time                                   1.24
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/ser_done_reg/CK (SDFFRQX2M)           0.00     999.97 r
+  library setup time                      -0.40     999.58
+  data required time                                999.58
+  -----------------------------------------------------------
+  data required time                                999.58
+  data arrival time                                  -1.24
+  -----------------------------------------------------------
+  slack (MET)                                       998.33
+
+
+  Startpoint: U1/cur_state_reg[0]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/Counter_reg[2]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U1/cur_state_reg[0]/CK (SDFFRQX2M)       0.00       0.00 r
+  U1/cur_state_reg[0]/Q (SDFFRQX2M)        0.50       0.50 f
+  U1/U12/Y (NAND3X2M)                      0.13       0.63 r
+  U1/U8/Y (NAND2X2M)                       0.12       0.75 f
+  U1/ser_en (FSM_TX_test_1)                0.00       0.75 f
+  U2/ser_en (serializer_TX_test_1)         0.00       0.75 f
+  U2/U19/Y (INVX2M)                        0.15       0.90 r
+  U2/U32/Y (NOR2X2M)                       0.07       0.97 f
+  U2/U25/Y (AOI21X2M)                      0.14       1.10 r
+  U2/U20/Y (OAI32X1M)                      0.11       1.21 f
+  U2/Counter_reg[2]/D (SDFFRQX2M)          0.00       1.21 f
+  data arrival time                                   1.21
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/Counter_reg[2]/CK (SDFFRQX2M)         0.00     999.97 r
+  library setup time                      -0.40     999.58
+  data required time                                999.58
+  -----------------------------------------------------------
+  data required time                                999.58
+  data arrival time                                  -1.21
+  -----------------------------------------------------------
+  slack (MET)                                       998.36
+
+
+  Startpoint: U1/cur_state_reg[0]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/Counter_reg[3]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U1/cur_state_reg[0]/CK (SDFFRQX2M)       0.00       0.00 r
+  U1/cur_state_reg[0]/Q (SDFFRQX2M)        0.50       0.50 f
+  U1/U12/Y (NAND3X2M)                      0.13       0.63 r
+  U1/U8/Y (NAND2X2M)                       0.12       0.75 f
+  U1/ser_en (FSM_TX_test_1)                0.00       0.75 f
+  U2/ser_en (serializer_TX_test_1)         0.00       0.75 f
+  U2/U19/Y (INVX2M)                        0.15       0.90 r
+  U2/U32/Y (NOR2X2M)                       0.07       0.97 f
+  U2/U25/Y (AOI21X2M)                      0.14       1.10 r
+  U2/U28/Y (OAI2B2X1M)                     0.10       1.20 f
+  U2/Counter_reg[3]/D (SDFFRQX2M)          0.00       1.20 f
+  data arrival time                                   1.20
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/Counter_reg[3]/CK (SDFFRQX2M)         0.00     999.97 r
+  library setup time                      -0.40     999.58
+  data required time                                999.58
+  -----------------------------------------------------------
+  data required time                                999.58
+  data arrival time                                  -1.20
+  -----------------------------------------------------------
+  slack (MET)                                       998.37
+
+
+  Startpoint: U1/cur_state_reg[2]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/Counter_reg[0]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U1/cur_state_reg[2]/CK (SDFFRQX2M)       0.00       0.00 r
+  U1/cur_state_reg[2]/Q (SDFFRQX2M)        0.47       0.47 f
+  U1/U15/Y (INVX2M)                        0.13       0.60 r
+  U1/U12/Y (NAND3X2M)                      0.15       0.75 f
+  U1/U8/Y (NAND2X2M)                       0.14       0.89 r
+  U1/ser_en (FSM_TX_test_1)                0.00       0.89 r
+  U2/ser_en (serializer_TX_test_1)         0.00       0.89 r
+  U2/U19/Y (INVX2M)                        0.10       0.99 f
+  U2/U32/Y (NOR2X2M)                       0.12       1.11 r
+  U2/Counter_reg[0]/D (SDFFRQX2M)          0.00       1.11 r
+  data arrival time                                   1.11
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/Counter_reg[0]/CK (SDFFRQX2M)         0.00     999.97 r
+  library setup time                      -0.28     999.70
+  data required time                                999.70
+  -----------------------------------------------------------
+  data required time                                999.70
+  data arrival time                                  -1.11
+  -----------------------------------------------------------
+  slack (MET)                                       998.59
+
+
+  Startpoint: U1/cur_state_reg[2]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/Counter_reg[1]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U1/cur_state_reg[2]/CK (SDFFRQX2M)       0.00       0.00 r
+  U1/cur_state_reg[2]/Q (SDFFRQX2M)        0.47       0.47 f
+  U1/U15/Y (INVX2M)                        0.13       0.60 r
+  U1/U12/Y (NAND3X2M)                      0.15       0.75 f
+  U1/U8/Y (NAND2X2M)                       0.14       0.89 r
+  U1/ser_en (FSM_TX_test_1)                0.00       0.89 r
+  U2/ser_en (serializer_TX_test_1)         0.00       0.89 r
+  U2/U19/Y (INVX2M)                        0.10       0.99 f
+  U2/U36/Y (NOR2X2M)                       0.10       1.09 r
+  U2/Counter_reg[1]/D (SDFFRQX2M)          0.00       1.09 r
+  data arrival time                                   1.09
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/Counter_reg[1]/CK (SDFFRQX2M)         0.00     999.97 r
+  library setup time                      -0.26     999.71
+  data required time                                999.71
+  -----------------------------------------------------------
+  data required time                                999.71
+  data arrival time                                  -1.09
+  -----------------------------------------------------------
+  slack (MET)                                       998.62
+
+
+  Startpoint: U1/cur_state_reg[0]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U1/cur_state_reg[1]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U1/cur_state_reg[0]/CK (SDFFRQX2M)       0.00       0.00 r
+  U1/cur_state_reg[0]/Q (SDFFRQX2M)        0.50       0.50 f
+  U1/U12/Y (NAND3X2M)                      0.13       0.63 r
+  U1/U8/Y (NAND2X2M)                       0.12       0.75 f
+  U1/U9/Y (NAND2BX2M)                      0.20       0.95 f
+  U1/cur_state_reg[1]/D (SDFFRQX2M)        0.00       0.95 f
+  data arrival time                                   0.95
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U1/cur_state_reg[1]/CK (SDFFRQX2M)       0.00     999.97 r
+  library setup time                      -0.40     999.58
+  data required time                                999.58
+  -----------------------------------------------------------
+  data required time                                999.58
+  data arrival time                                  -0.95
+  -----------------------------------------------------------
+  slack (MET)                                       998.63
+
+
+  Startpoint: U1/cur_state_reg[2]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U1/cur_state_reg[0]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U1/cur_state_reg[2]/CK (SDFFRQX2M)       0.00       0.00 r
+  U1/cur_state_reg[2]/Q (SDFFRQX2M)        0.47       0.47 f
+  U1/U15/Y (INVX2M)                        0.13       0.60 r
+  U1/U7/Y (NOR2X2M)                        0.08       0.68 f
+  U1/U11/Y (NAND2BX2M)                     0.13       0.81 r
+  U1/U16/Y (NAND3X2M)                      0.09       0.89 f
+  U1/cur_state_reg[0]/D (SDFFRQX2M)        0.00       0.89 f
+  data arrival time                                   0.89
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U1/cur_state_reg[0]/CK (SDFFRQX2M)       0.00     999.97 r
+  library setup time                      -0.39     999.58
+  data required time                                999.58
+  -----------------------------------------------------------
+  data required time                                999.58
+  data arrival time                                  -0.89
+  -----------------------------------------------------------
+  slack (MET)                                       998.69
+
+
+  Startpoint: U1/cur_state_reg[2]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U1/cur_state_reg[2]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U1/cur_state_reg[2]/CK (SDFFRQX2M)       0.00       0.00 r
+  U1/cur_state_reg[2]/Q (SDFFRQX2M)        0.47       0.47 f
+  U1/U15/Y (INVX2M)                        0.13       0.60 r
+  U1/U7/Y (NOR2X2M)                        0.08       0.68 f
+  U1/U11/Y (NAND2BX2M)                     0.13       0.81 r
+  U1/U14/Y (OAI2B1X2M)                     0.08       0.88 f
+  U1/cur_state_reg[2]/D (SDFFRQX2M)        0.00       0.88 f
+  data arrival time                                   0.88
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U1/cur_state_reg[2]/CK (SDFFRQX2M)       0.00     999.97 r
+  library setup time                      -0.39     999.59
+  data required time                                999.59
+  -----------------------------------------------------------
+  data required time                                999.59
+  data arrival time                                  -0.88
+  -----------------------------------------------------------
+  slack (MET)                                       998.70
+
+
+  Startpoint: U4/P_DATA_Hold_reg[7]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[7]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U4/P_DATA_Hold_reg[7]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U4/P_DATA_Hold_reg[7]/Q (SDFFRQX2M)                     0.46       0.46 f
+  U4/U15/Y (AO2B2X2M)                                     0.25       0.71 f
+  U4/P_DATA_Hold_reg[7]/D (SDFFRQX2M)                     0.00       0.71 f
+  data arrival time                                                  0.71
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[7]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.39     999.58
+  data required time                                               999.58
+  --------------------------------------------------------------------------
+  data required time                                               999.58
+  data arrival time                                                 -0.71
+  --------------------------------------------------------------------------
+  slack (MET)                                                      998.87
+
+
+  Startpoint: U4/P_DATA_Hold_reg[3]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[3]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U4/P_DATA_Hold_reg[3]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U4/P_DATA_Hold_reg[3]/Q (SDFFRQX2M)                     0.46       0.46 f
+  U4/U11/Y (AO2B2X2M)                                     0.25       0.71 f
+  U4/P_DATA_Hold_reg[3]/D (SDFFRQX2M)                     0.00       0.71 f
+  data arrival time                                                  0.71
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[3]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.39     999.58
+  data required time                                               999.58
+  --------------------------------------------------------------------------
+  data required time                                               999.58
+  data arrival time                                                 -0.71
+  --------------------------------------------------------------------------
+  slack (MET)                                                      998.87
+
+
+  Startpoint: U4/P_DATA_Hold_reg[4]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[4]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U4/P_DATA_Hold_reg[4]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U4/P_DATA_Hold_reg[4]/Q (SDFFRQX2M)                     0.46       0.46 f
+  U4/U12/Y (AO2B2X2M)                                     0.25       0.71 f
+  U4/P_DATA_Hold_reg[4]/D (SDFFRQX2M)                     0.00       0.71 f
+  data arrival time                                                  0.71
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[4]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.39     999.58
+  data required time                                               999.58
+  --------------------------------------------------------------------------
+  data required time                                               999.58
+  data arrival time                                                 -0.71
+  --------------------------------------------------------------------------
+  slack (MET)                                                      998.88
+
+
+  Startpoint: U4/P_DATA_Hold_reg[0]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[0]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U4/P_DATA_Hold_reg[0]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U4/P_DATA_Hold_reg[0]/Q (SDFFRQX2M)                     0.46       0.46 f
+  U4/U8/Y (AO2B2X2M)                                      0.25       0.71 f
+  U4/P_DATA_Hold_reg[0]/D (SDFFRQX2M)                     0.00       0.71 f
+  data arrival time                                                  0.71
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[0]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.39     999.58
+  data required time                                               999.58
+  --------------------------------------------------------------------------
+  data required time                                               999.58
+  data arrival time                                                 -0.71
+  --------------------------------------------------------------------------
+  slack (MET)                                                      998.88
+
+
+  Startpoint: U4/P_DATA_Hold_reg[5]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[5]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U4/P_DATA_Hold_reg[5]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U4/P_DATA_Hold_reg[5]/Q (SDFFRQX2M)                     0.45       0.45 f
+  U4/U13/Y (AO2B2X2M)                                     0.25       0.70 f
+  U4/P_DATA_Hold_reg[5]/D (SDFFRQX2M)                     0.00       0.70 f
+  data arrival time                                                  0.70
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[5]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.39     999.58
+  data required time                                               999.58
+  --------------------------------------------------------------------------
+  data required time                                               999.58
+  data arrival time                                                 -0.70
+  --------------------------------------------------------------------------
+  slack (MET)                                                      998.88
+
+
+  Startpoint: U4/P_DATA_Hold_reg[1]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[1]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U4/P_DATA_Hold_reg[1]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U4/P_DATA_Hold_reg[1]/Q (SDFFRQX2M)                     0.45       0.45 f
+  U4/U9/Y (AO2B2X2M)                                      0.25       0.70 f
+  U4/P_DATA_Hold_reg[1]/D (SDFFRQX2M)                     0.00       0.70 f
+  data arrival time                                                  0.70
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[1]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.39     999.58
+  data required time                                               999.58
+  --------------------------------------------------------------------------
+  data required time                                               999.58
+  data arrival time                                                 -0.70
+  --------------------------------------------------------------------------
+  slack (MET)                                                      998.88
+
+
+  Startpoint: U4/P_DATA_Hold_reg[6]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[6]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U4/P_DATA_Hold_reg[6]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U4/P_DATA_Hold_reg[6]/Q (SDFFRQX2M)                     0.45       0.45 f
+  U4/U14/Y (AO2B2X2M)                                     0.25       0.70 f
+  U4/P_DATA_Hold_reg[6]/D (SDFFRQX2M)                     0.00       0.70 f
+  data arrival time                                                  0.70
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[6]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.39     999.58
+  data required time                                               999.58
+  --------------------------------------------------------------------------
+  data required time                                               999.58
+  data arrival time                                                 -0.70
+  --------------------------------------------------------------------------
+  slack (MET)                                                      998.88
+
+
+  Startpoint: U4/P_DATA_Hold_reg[2]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[2]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U4/P_DATA_Hold_reg[2]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U4/P_DATA_Hold_reg[2]/Q (SDFFRQX2M)                     0.45       0.45 f
+  U4/U10/Y (AO2B2X2M)                                     0.25       0.70 f
+  U4/P_DATA_Hold_reg[2]/D (SDFFRQX2M)                     0.00       0.70 f
+  data arrival time                                                  0.70
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[2]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.39     999.58
+  data required time                                               999.58
+  --------------------------------------------------------------------------
+  data required time                                               999.58
+  data arrival time                                                 -0.70
+  --------------------------------------------------------------------------
+  slack (MET)                                                      998.88
+
+
+  Startpoint: U1/cur_state_reg[0]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U1/cur_state_reg[1]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U1/cur_state_reg[0]/CK (SDFFRQX2M)       0.00       0.00 r
+  U1/cur_state_reg[0]/Q (SDFFRQX2M)        0.50       0.50 f
+  U1/cur_state_reg[1]/SI (SDFFRQX2M)       0.00       0.50 f
+  data arrival time                                   0.50
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U1/cur_state_reg[1]/CK (SDFFRQX2M)       0.00     999.97 r
+  library setup time                      -0.51     999.46
+  data required time                                999.46
+  -----------------------------------------------------------
+  data required time                                999.46
+  data arrival time                                  -0.50
+  -----------------------------------------------------------
+  slack (MET)                                       998.96
+
+
+  Startpoint: U2/Counter_reg[0]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/Counter_reg[1]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U2/Counter_reg[0]/CK (SDFFRQX2M)         0.00       0.00 r
+  U2/Counter_reg[0]/Q (SDFFRQX2M)          0.49       0.49 f
+  U2/Counter_reg[1]/SI (SDFFRQX2M)         0.00       0.49 f
+  data arrival time                                   0.49
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/Counter_reg[1]/CK (SDFFRQX2M)         0.00     999.97 r
+  library setup time                      -0.51     999.47
+  data required time                                999.47
+  -----------------------------------------------------------
+  data required time                                999.47
+  data arrival time                                  -0.49
+  -----------------------------------------------------------
+  slack (MET)                                       998.97
+
+
+  Startpoint: U2/Counter_reg[3]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/P_DATA_Hold_reg[0]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U2/Counter_reg[3]/CK (SDFFRQX2M)                        0.00       0.00 r
+  U2/Counter_reg[3]/Q (SDFFRQX2M)                         0.48       0.48 f
+  U2/P_DATA_Hold_reg[0]/SI (SDFFRQX2M)                    0.00       0.48 f
+  data arrival time                                                  0.48
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U2/P_DATA_Hold_reg[0]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.51     999.47
+  data required time                                               999.47
+  --------------------------------------------------------------------------
+  data required time                                               999.47
+  data arrival time                                                 -0.48
+  --------------------------------------------------------------------------
+  slack (MET)                                                      998.98
+
+
+  Startpoint: U2/Counter_reg[1]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/Counter_reg[2]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U2/Counter_reg[1]/CK (SDFFRQX2M)         0.00       0.00 r
+  U2/Counter_reg[1]/Q (SDFFRQX2M)          0.48       0.48 f
+  U2/Counter_reg[2]/SI (SDFFRQX2M)         0.00       0.48 f
+  data arrival time                                   0.48
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/Counter_reg[2]/CK (SDFFRQX2M)         0.00     999.97 r
+  library setup time                      -0.51     999.47
+  data required time                                999.47
+  -----------------------------------------------------------
+  data required time                                999.47
+  data arrival time                                  -0.48
+  -----------------------------------------------------------
+  slack (MET)                                       998.99
+
+
+  Startpoint: U1/cur_state_reg[2]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/Counter_Done_reg
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U1/cur_state_reg[2]/CK (SDFFRQX2M)       0.00       0.00 r
+  U1/cur_state_reg[2]/Q (SDFFRQX2M)        0.47       0.47 f
+  U1/test_so (FSM_TX_test_1)               0.00       0.47 f
+  U2/test_si (serializer_TX_test_1)        0.00       0.47 f
+  U2/Counter_Done_reg/SI (SDFFRQX2M)       0.00       0.47 f
+  data arrival time                                   0.47
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/Counter_Done_reg/CK (SDFFRQX2M)       0.00     999.97 r
+  library setup time                      -0.51     999.47
+  data required time                                999.47
+  -----------------------------------------------------------
+  data required time                                999.47
+  data arrival time                                  -0.47
+  -----------------------------------------------------------
+  slack (MET)                                       999.00
+
+
+  Startpoint: U1/cur_state_reg[1]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U1/cur_state_reg[2]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U1/cur_state_reg[1]/CK (SDFFRQX2M)       0.00       0.00 r
+  U1/cur_state_reg[1]/Q (SDFFRQX2M)        0.47       0.47 f
+  U1/cur_state_reg[2]/SI (SDFFRQX2M)       0.00       0.47 f
+  data arrival time                                   0.47
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U1/cur_state_reg[2]/CK (SDFFRQX2M)       0.00     999.97 r
+  library setup time                      -0.50     999.47
+  data required time                                999.47
+  -----------------------------------------------------------
+  data required time                                999.47
+  data arrival time                                  -0.47
+  -----------------------------------------------------------
+  slack (MET)                                       999.00
+
+
+  Startpoint: U2/ser_done_reg
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[0]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U2/ser_done_reg/CK (SDFFRQX2M)                          0.00       0.00 r
+  U2/ser_done_reg/Q (SDFFRQX2M)                           0.47       0.47 f
+  U2/ser_done (serializer_TX_test_1)                      0.00       0.47 f
+  U4/test_si (Parity_Calc_TX_test_1)                      0.00       0.47 f
+  U4/P_DATA_Hold_reg[0]/SI (SDFFRQX2M)                    0.00       0.47 f
+  data arrival time                                                  0.47
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[0]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.50     999.47
+  data required time                                               999.47
+  --------------------------------------------------------------------------
+  data required time                                               999.47
+  data arrival time                                                 -0.47
+  --------------------------------------------------------------------------
+  slack (MET)                                                      999.00
+
+
+  Startpoint: U2/Counter_reg[2]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/Counter_reg[3]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U2/Counter_reg[2]/CK (SDFFRQX2M)         0.00       0.00 r
+  U2/Counter_reg[2]/Q (SDFFRQX2M)          0.46       0.46 f
+  U2/Counter_reg[3]/SI (SDFFRQX2M)         0.00       0.46 f
+  data arrival time                                   0.46
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/Counter_reg[3]/CK (SDFFRQX2M)         0.00     999.97 r
+  library setup time                      -0.50     999.47
+  data required time                                999.47
+  -----------------------------------------------------------
+  data required time                                999.47
+  data arrival time                                  -0.46
+  -----------------------------------------------------------
+  slack (MET)                                       999.01
+
+
+  Startpoint: U4/P_DATA_Hold_reg[7]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U4/par_bit_reg
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U4/P_DATA_Hold_reg[7]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U4/P_DATA_Hold_reg[7]/Q (SDFFRQX2M)                     0.46       0.46 f
+  U4/par_bit_reg/SI (SDFFRQX2M)                           0.00       0.46 f
+  data arrival time                                                  0.46
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/par_bit_reg/CK (SDFFRQX2M)                           0.00     999.97 r
+  library setup time                                     -0.50     999.47
+  data required time                                               999.47
+  --------------------------------------------------------------------------
+  data required time                                               999.47
+  data arrival time                                                 -0.46
+  --------------------------------------------------------------------------
+  slack (MET)                                                      999.01
+
+
+  Startpoint: U4/P_DATA_Hold_reg[3]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[4]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U4/P_DATA_Hold_reg[3]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U4/P_DATA_Hold_reg[3]/Q (SDFFRQX2M)                     0.46       0.46 f
+  U4/P_DATA_Hold_reg[4]/SI (SDFFRQX2M)                    0.00       0.46 f
+  data arrival time                                                  0.46
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[4]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.50     999.47
+  data required time                                               999.47
+  --------------------------------------------------------------------------
+  data required time                                               999.47
+  data arrival time                                                 -0.46
+  --------------------------------------------------------------------------
+  slack (MET)                                                      999.01
+
+
+  Startpoint: U2/ser_data_reg
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/ser_done_reg
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U2/ser_data_reg/CK (SDFFRQX2M)           0.00       0.00 r
+  U2/ser_data_reg/Q (SDFFRQX2M)            0.46       0.46 f
+  U2/ser_done_reg/SI (SDFFRQX2M)           0.00       0.46 f
+  data arrival time                                   0.46
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/ser_done_reg/CK (SDFFRQX2M)           0.00     999.97 r
+  library setup time                      -0.50     999.47
+  data required time                                999.47
+  -----------------------------------------------------------
+  data required time                                999.47
+  data arrival time                                  -0.46
+  -----------------------------------------------------------
+  slack (MET)                                       999.01
+
+
+  Startpoint: U4/P_DATA_Hold_reg[4]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[5]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U4/P_DATA_Hold_reg[4]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U4/P_DATA_Hold_reg[4]/Q (SDFFRQX2M)                     0.46       0.46 f
+  U4/P_DATA_Hold_reg[5]/SI (SDFFRQX2M)                    0.00       0.46 f
+  data arrival time                                                  0.46
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[5]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.50     999.47
+  data required time                                               999.47
+  --------------------------------------------------------------------------
+  data required time                                               999.47
+  data arrival time                                                 -0.46
+  --------------------------------------------------------------------------
+  slack (MET)                                                      999.02
+
+
+  Startpoint: U4/P_DATA_Hold_reg[0]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[1]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U4/P_DATA_Hold_reg[0]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U4/P_DATA_Hold_reg[0]/Q (SDFFRQX2M)                     0.46       0.46 f
+  U4/P_DATA_Hold_reg[1]/SI (SDFFRQX2M)                    0.00       0.46 f
+  data arrival time                                                  0.46
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[1]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.50     999.47
+  data required time                                               999.47
+  --------------------------------------------------------------------------
+  data required time                                               999.47
+  data arrival time                                                 -0.46
+  --------------------------------------------------------------------------
+  slack (MET)                                                      999.02
+
+
+  Startpoint: U4/P_DATA_Hold_reg[5]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[6]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U4/P_DATA_Hold_reg[5]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U4/P_DATA_Hold_reg[5]/Q (SDFFRQX2M)                     0.45       0.45 f
+  U4/P_DATA_Hold_reg[6]/SI (SDFFRQX2M)                    0.00       0.45 f
+  data arrival time                                                  0.45
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[6]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.50     999.47
+  data required time                                               999.47
+  --------------------------------------------------------------------------
+  data required time                                               999.47
+  data arrival time                                                 -0.45
+  --------------------------------------------------------------------------
+  slack (MET)                                                      999.02
+
+
+  Startpoint: U4/P_DATA_Hold_reg[1]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[2]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U4/P_DATA_Hold_reg[1]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U4/P_DATA_Hold_reg[1]/Q (SDFFRQX2M)                     0.45       0.45 f
+  U4/P_DATA_Hold_reg[2]/SI (SDFFRQX2M)                    0.00       0.45 f
+  data arrival time                                                  0.45
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[2]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.50     999.47
+  data required time                                               999.47
+  --------------------------------------------------------------------------
+  data required time                                               999.47
+  data arrival time                                                 -0.45
+  --------------------------------------------------------------------------
+  slack (MET)                                                      999.02
+
+
+  Startpoint: U4/P_DATA_Hold_reg[6]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[7]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U4/P_DATA_Hold_reg[6]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U4/P_DATA_Hold_reg[6]/Q (SDFFRQX2M)                     0.45       0.45 f
+  U4/P_DATA_Hold_reg[7]/SI (SDFFRQX2M)                    0.00       0.45 f
+  data arrival time                                                  0.45
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[7]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.50     999.47
+  data required time                                               999.47
+  --------------------------------------------------------------------------
+  data required time                                               999.47
+  data arrival time                                                 -0.45
+  --------------------------------------------------------------------------
+  slack (MET)                                                      999.02
+
+
+  Startpoint: U4/P_DATA_Hold_reg[2]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U4/P_DATA_Hold_reg[3]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U4/P_DATA_Hold_reg[2]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U4/P_DATA_Hold_reg[2]/Q (SDFFRQX2M)                     0.45       0.45 f
+  U4/P_DATA_Hold_reg[3]/SI (SDFFRQX2M)                    0.00       0.45 f
+  data arrival time                                                  0.45
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U4/P_DATA_Hold_reg[3]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.50     999.47
+  data required time                                               999.47
+  --------------------------------------------------------------------------
+  data required time                                               999.47
+  data arrival time                                                 -0.45
+  --------------------------------------------------------------------------
+  slack (MET)                                                      999.02
+
+
+  Startpoint: U2/P_DATA_Hold_reg[5]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/P_DATA_Hold_reg[6]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U2/P_DATA_Hold_reg[5]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U2/P_DATA_Hold_reg[5]/Q (SDFFRQX2M)                     0.45       0.45 f
+  U2/P_DATA_Hold_reg[6]/SI (SDFFRQX2M)                    0.00       0.45 f
+  data arrival time                                                  0.45
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U2/P_DATA_Hold_reg[6]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.50     999.47
+  data required time                                               999.47
+  --------------------------------------------------------------------------
+  data required time                                               999.47
+  data arrival time                                                 -0.45
+  --------------------------------------------------------------------------
+  slack (MET)                                                      999.02
+
+
+  Startpoint: U2/P_DATA_Hold_reg[4]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/P_DATA_Hold_reg[5]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U2/P_DATA_Hold_reg[4]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U2/P_DATA_Hold_reg[4]/Q (SDFFRQX2M)                     0.45       0.45 f
+  U2/P_DATA_Hold_reg[5]/SI (SDFFRQX2M)                    0.00       0.45 f
+  data arrival time                                                  0.45
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U2/P_DATA_Hold_reg[5]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.50     999.47
+  data required time                                               999.47
+  --------------------------------------------------------------------------
+  data required time                                               999.47
+  data arrival time                                                 -0.45
+  --------------------------------------------------------------------------
+  slack (MET)                                                      999.02
+
+
+  Startpoint: U2/P_DATA_Hold_reg[3]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/P_DATA_Hold_reg[4]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U2/P_DATA_Hold_reg[3]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U2/P_DATA_Hold_reg[3]/Q (SDFFRQX2M)                     0.45       0.45 f
+  U2/P_DATA_Hold_reg[4]/SI (SDFFRQX2M)                    0.00       0.45 f
+  data arrival time                                                  0.45
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U2/P_DATA_Hold_reg[4]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.50     999.47
+  data required time                                               999.47
+  --------------------------------------------------------------------------
+  data required time                                               999.47
+  data arrival time                                                 -0.45
+  --------------------------------------------------------------------------
+  slack (MET)                                                      999.02
+
+
+  Startpoint: U2/P_DATA_Hold_reg[2]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/P_DATA_Hold_reg[3]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U2/P_DATA_Hold_reg[2]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U2/P_DATA_Hold_reg[2]/Q (SDFFRQX2M)                     0.45       0.45 f
+  U2/P_DATA_Hold_reg[3]/SI (SDFFRQX2M)                    0.00       0.45 f
+  data arrival time                                                  0.45
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U2/P_DATA_Hold_reg[3]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.50     999.47
+  data required time                                               999.47
+  --------------------------------------------------------------------------
+  data required time                                               999.47
+  data arrival time                                                 -0.45
+  --------------------------------------------------------------------------
+  slack (MET)                                                      999.02
+
+
+  Startpoint: U2/P_DATA_Hold_reg[1]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/P_DATA_Hold_reg[2]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U2/P_DATA_Hold_reg[1]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U2/P_DATA_Hold_reg[1]/Q (SDFFRQX2M)                     0.45       0.45 f
+  U2/P_DATA_Hold_reg[2]/SI (SDFFRQX2M)                    0.00       0.45 f
+  data arrival time                                                  0.45
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U2/P_DATA_Hold_reg[2]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.50     999.47
+  data required time                                               999.47
+  --------------------------------------------------------------------------
+  data required time                                               999.47
+  data arrival time                                                 -0.45
+  --------------------------------------------------------------------------
+  slack (MET)                                                      999.02
+
+
+  Startpoint: U2/P_DATA_Hold_reg[0]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/P_DATA_Hold_reg[1]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U2/P_DATA_Hold_reg[0]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U2/P_DATA_Hold_reg[0]/Q (SDFFRQX2M)                     0.45       0.45 f
+  U2/P_DATA_Hold_reg[1]/SI (SDFFRQX2M)                    0.00       0.45 f
+  data arrival time                                                  0.45
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U2/P_DATA_Hold_reg[1]/CK (SDFFRQX2M)                    0.00     999.97 r
+  library setup time                                     -0.50     999.47
+  data required time                                               999.47
+  --------------------------------------------------------------------------
+  data required time                                               999.47
+  data arrival time                                                 -0.45
+  --------------------------------------------------------------------------
+  slack (MET)                                                      999.02
+
+
+  Startpoint: U2/P_DATA_Hold_reg[6]
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/ser_data_reg
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U2/P_DATA_Hold_reg[6]/CK (SDFFRQX2M)                    0.00       0.00 r
+  U2/P_DATA_Hold_reg[6]/Q (SDFFRQX2M)                     0.45       0.45 f
+  U2/ser_data_reg/SI (SDFFRQX2M)                          0.00       0.45 f
+  data arrival time                                                  0.45
+
+  clock scan_clk (rise edge)                           1000.00    1000.00
+  clock network delay (ideal)                             0.00    1000.00
+  clock uncertainty                                      -0.03     999.97
+  U2/ser_data_reg/CK (SDFFRQX2M)                          0.00     999.97 r
+  library setup time                                     -0.50     999.47
+  data required time                                               999.47
+  --------------------------------------------------------------------------
+  data required time                                               999.47
+  data arrival time                                                 -0.45
+  --------------------------------------------------------------------------
+  slack (MET)                                                      999.02
+
+
+  Startpoint: U2/Counter_Done_reg
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: U2/Counter_reg[0]
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock scan_clk (rise edge)               0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  U2/Counter_Done_reg/CK (SDFFRQX2M)       0.00       0.00 r
+  U2/Counter_Done_reg/Q (SDFFRQX2M)        0.45       0.45 f
+  U2/Counter_reg[0]/SI (SDFFRQX2M)         0.00       0.45 f
+  data arrival time                                   0.45
+
+  clock scan_clk (rise edge)            1000.00    1000.00
+  clock network delay (ideal)              0.00    1000.00
+  clock uncertainty                       -0.03     999.97
+  U2/Counter_reg[0]/CK (SDFFRQX2M)         0.00     999.97 r
+  library setup time                      -0.50     999.47
+  data required time                                999.47
+  -----------------------------------------------------------
+  data required time                                999.47
+  data arrival time                                  -0.45
+  -----------------------------------------------------------
+  slack (MET)                                       999.03
+
+
+1

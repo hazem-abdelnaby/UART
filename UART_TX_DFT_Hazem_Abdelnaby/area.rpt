@@ -1,0 +1,50 @@
+ 
+****************************************
+Report : area
+Design : Top_TX
+Version: O-2018.06-SP1
+Date   : Tue Sep  1 00:53:01 2026
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    scmetro_tsmc_cl013g_rvt_ss_1p08v_125c (File: /home/ICer/Assigments/Ass_DFT_1.0/std_cells/scmetro_tsmc_cl013g_rvt_ss_1p08v_125c.db)
+
+Number of ports:                           76
+Number of nets:                           172
+Number of cells:                          105
+Number of combinational cells:             73
+Number of sequential cells:                26
+Number of macros/black boxes:               0
+Number of buf/inv:                         10
+Number of references:                       7
+
+Combinational area:                565.992707
+Buf/Inv area:                       42.361201
+Noncombinational area:             856.637634
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                  1422.630342
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  --------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-    Noncombi-  Black-
+                                  Total      Total    national  national   boxes   Design
+--------------------------------  ---------  -------  --------  ---------  ------  ---------------------
+Top_TX                            1422.6303    100.0    4.7068     0.0000  0.0000  Top_TX
+U1                                 189.4487     13.3   90.6059    98.8428  0.0000  FSM_TX_test_1
+U2                                 696.6064     49.0  235.3400   461.2664  0.0000  serializer_TX_test_1
+U3                                  30.5942      2.2   30.5942     0.0000  0.0000  MUX_TX
+U4                                 477.7402     33.6  181.2118   296.5284  0.0000  Parity_Calc_TX_test_1
+U5_CLK                              11.7670      0.8   11.7670     0.0000  0.0000  MUX_2X1_1
+U5_RST                              11.7670      0.8   11.7670     0.0000  0.0000  MUX_2X1_0
+--------------------------------  ---------  -------  --------  ---------  ------  ---------------------
+Total                                                 565.9927   856.6376  0.0000
+
+1
